@@ -295,6 +295,88 @@ dict(group="guia-obranueva", slug="luz-gas-vivienda-obra-nueva", tag="Obra nueva
 <h2>Qué potencia contratar</h2>
 <p>El boletín marca la potencia máxima de la instalación, pero no hace falta contratarla entera. Las viviendas nuevas suelen tener placa de inducción, aerotermia o preinstalación para cargar el coche eléctrico, así que conviene ajustarla al uso real desde el principio, porque después solo se puede cambiar una vez cada 12 meses. Lo explicamos en la guía <a href="@@guia-potencia@@">qué potencia de luz contratar en un piso</a>.</p>
 {cta()}'''),
+
+dict(group="guia-herencia", slug="cambio-titular-luz-gas-fallecimiento-herencia", tag="Herencias",
+ h1="Luz y gas de un piso heredado: cambio de titular por fallecimiento",
+ title="Cambio de titular de luz y gas por fallecimiento",
+ desc="Qué hacer con la luz y el gas de un piso heredado: documentos para el cambio de titular por fallecimiento, qué pasa con las deudas y cómo mantener el suministro hasta la venta.",
+ resumen="Documentos, deudas del fallecido y cómo mantener la luz y el gas mientras se vende la vivienda.",
+ body=f'''<p class="meta">Guía para inmobiliarias y administradores de fincas · Actualizada en noviembre de 2026</p>
+<p>Muchas de las viviendas que llegan a una inmobiliaria son herencias. Y en casi todas pasa lo mismo: la luz y el gas siguen a nombre de la persona fallecida, los recibos se cargan en una cuenta que el banco ha bloqueado y nadie sabe muy bien quién tiene que hacer el trámite. Resolverlo al captar el inmueble evita sorpresas en las visitas y en la entrega de llaves.</p>
+<h2>El contrato no se cancela solo</h2>
+<p>Cuando el titular fallece, el contrato de suministro no se da de baja automáticamente: la luz y el gas siguen funcionando y se siguen emitiendo facturas a su nombre. El problema llega cuando el banco bloquea la cuenta del fallecido y los recibos se devuelven. Un recibo devuelto puede acabar en impago y, si no se resuelve, la comercializadora puede iniciar el procedimiento de corte.</p>
+<p>Además, el contrato de suministro es personal y su titular debe ser quien usa la energía. Por eso lo correcto es hacer un <a href="@@guia-titular@@">cambio de titular</a> a nombre de un heredero o de la persona que vaya a ocuparse de la vivienda.</p>
+<h2>Quién puede ponerlo a su nombre</h2>
+<p>Lo habitual es que lo pida el cónyuge o la pareja que vive en la vivienda, o uno de los herederos. Si hay varios herederos, basta con que el contrato quede a nombre de uno de ellos, normalmente el que se encarga de la venta o de los gastos del piso. Cada comercializadora puede pedir una forma distinta de acreditar la relación con la vivienda.</p>
+<h2>Qué documentos se suelen pedir</h2>
+<ul>
+<li>Nombre completo y DNI o NIE del nuevo titular.</li>
+<li>Certificado de defunción del titular anterior.</li>
+<li>Un documento que acredite el derecho a usar la vivienda: testamento, declaración de herederos, escritura o, en su caso, contrato de alquiler. No todas las comercializadoras lo piden, pero conviene tenerlo a mano.</li>
+<li>El <a href="@@guia-cups@@">CUPS</a> de la luz y el del gas, y los datos del contrato actual (aparecen en cualquier factura).</li>
+<li>Un IBAN del nuevo titular para domiciliar los recibos.</li>
+<li>Teléfono y email de contacto.</li>
+</ul>
+<p>El resto de datos los tienes en la <a href="@@guia-datos@@">checklist de datos para tramitar luz y gas</a>.</p>
+<h2>¿Cuánto cuesta?</h2>
+<p>El cambio de titular, manteniendo la misma potencia, suele ser gratuito. Lo que puede tener coste es lo que se haga a la vez: cambiar la <a href="@@guia-potencia@@">potencia contratada</a> o, en instalaciones muy antiguas, la revisión que puede pedir la distribuidora.</p>
+<h2>¿Y las deudas del fallecido?</h2>
+<p>Poner el contrato a nombre de un heredero no le obliga, por sí solo, a pagar las facturas antiguas. Pero las deudas del fallecido, también las de luz y gas, forman parte de la herencia, y quien la acepta responde de ellas según cómo la acepte (pura y simplemente o a beneficio de inventario). Si hay recibos pendientes, lo prudente es:</p>
+<ul>
+<li>Pedir una factura o un certificado de deuda antes de hacer el trámite.</li>
+<li>Solicitar un contrato nuevo <strong>sin subrogación</strong>, para que empiece desde cero, y resolver la deuda pendiente dentro del reparto de la herencia.</li>
+</ul>
+<div class="nota"><strong>Consejo para la agencia:</strong> cuando captes un piso heredado, pregunta a los herederos a nombre de quién están la luz y el gas y en qué cuenta se cargan los recibos. Si la respuesta es "a nombre de mi madre, en su cuenta", conviene hacer el cambio de titular antes de empezar las visitas.</div>
+<h2>Si el piso se va a vender: no lo des de baja</h2>
+<p>Ante una vivienda vacía, la tentación es dar de baja la luz y el gas para no pagar más. Normalmente no compensa: sin luz no se pueden enseñar bien el piso ni hacer reparaciones, y volver a dar de alta el suministro tiene costes regulados y plazos, y puede exigir boletín (lo explicamos en la guía de <a href="@@guia-alta@@">alta de luz en un piso sin suministro</a>). En el gas, si la instalación pasa mucho tiempo sin suministro, el alta puede requerir además un certificado de instalación.</p>
+<p>Lo práctico es mantener los contratos activos a nombre de uno de los herederos mientras dure la venta y, el día de la firma, hacer el cambio de titular al comprador, con la foto de las lecturas de los contadores. Si la vivienda va a estar mucho tiempo vacía, se puede valorar bajar la potencia para pagar menos de término fijo.</p>
+<h2>El bono social no se hereda</h2>
+<p>Si la persona fallecida tenía bono social, este no se traspasa al nuevo titular. Quien se quede la vivienda para vivir en ella tendrá que solicitarlo a su nombre, si cumple los requisitos.</p>
+<h2>No te olvides del gas</h2>
+<p>El gas tiene su propio contrato y su propio CUPS, así que hay que hacer el cambio de titular aparte. Aprovecha para preguntar cuándo fue la última inspección periódica de la instalación: lo explicamos en la guía de <a href="@@guia-gas@@">cambio de titular del gas</a>.</p>
+{cta("¿Llevas la venta de un piso heredado? Pásanos el contacto del heredero y nos ocupamos de poner la luz y el gas a su nombre, y después a nombre del comprador.")}'''),
+
+dict(group="guia-comunidad", slug="luz-comunidad-de-propietarios-zonas-comunes", tag="Comunidades",
+ h1="Luz de las zonas comunes de una comunidad de propietarios: titular, potencia e inspecciones",
+ title="Luz de la comunidad de propietarios: titular y potencia",
+ desc="A nombre de quién va la luz de portal, escalera, ascensor y garaje, qué documentos pide la comercializadora, qué peaje corresponde (2.0TD o 3.0TD) y cada cuánto hay inspección.",
+ resumen="Quién firma, qué documentos se piden, 2.0TD o 3.0TD y la inspección periódica de las instalaciones comunes.",
+ body=f'''<p class="meta">Guía para administradores de fincas · Actualizada en noviembre de 2026</p>
+<p>Además de los suministros de cada vivienda, cada edificio tiene uno o varios contratos de luz para las zonas comunes: portal, escaleras, ascensor, garaje, grupo de presión o alumbrado exterior. Es un contrato que se revisa poco y en el que se acumulan errores: titulares que ya no corresponden, potencias de hace décadas o inspecciones olvidadas.</p>
+<h2>A nombre de quién debe estar el contrato</h2>
+<p>El titular debe ser la <strong>comunidad de propietarios</strong>, con su propio NIF (el de las comunidades de propietarios empieza por la letra H). Así el contrato no depende de quién sea presidente en cada momento: cuando cambia el presidente o el administrador, el titular sigue siendo el mismo.</p>
+<p>En edificios antiguos es frecuente encontrar el contrato de zonas comunes a nombre de un antiguo presidente, de un vecino o incluso de la promotora. En ese caso conviene hacer un <a href="@@guia-titular@@">cambio de titular</a> a nombre de la comunidad.</p>
+<h2>Quién firma y qué documentos se piden</h2>
+<p>Firma en nombre de la comunidad su representante: el presidente o, si así se ha acordado, el administrador de fincas. Para un alta, un cambio de titular o un cambio de comercializadora se suele pedir:</p>
+<ul>
+<li>NIF de la comunidad de propietarios.</li>
+<li>DNI de la persona que firma en representación de la comunidad.</li>
+<li>Acta de la junta en la que se nombró al presidente o al administrador.</li>
+<li>El <a href="@@guia-cups@@">CUPS</a> de cada suministro (cada contador de zonas comunes tiene el suyo).</li>
+<li>La cuenta bancaria de la comunidad para domiciliar los recibos.</li>
+</ul>
+<div class="nota"><strong>Consejo para el despacho:</strong> cuando entres a gestionar una comunidad nueva, haz inventario de todos sus suministros (luz de escalera, ascensor, garaje, bombas, gas de la calefacción central si la hay) con su CUPS, su titular, su potencia y su comercializadora. Es la base para detectar contratos mal puestos o potencias que sobran.</div>
+<h2>2.0TD o 3.0TD: depende de la potencia</h2>
+<ul>
+<li><strong>Hasta 15 kW: peaje 2.0TD.</strong> Es el mismo que el de una vivienda, con dos potencias (punta y valle) y tres periodos de energía. Suele ser el caso de edificios sin ascensor o con un ascensor y pocos equipos más.</li>
+<li><strong>Más de 15 kW: peaje 3.0TD.</strong> Tiene seis periodos de potencia y seis de energía. En lugar de que salte el limitador, un maxímetro registra la potencia demandada y el exceso se factura con penalización. Es habitual en edificios con varios ascensores, garaje grande, bombas o depuradora.</li>
+</ul>
+<p>En ambos casos, la potencia contratada se paga todos los meses aunque no se use, así que una potencia sobredimensionada es un gasto fijo para todos los vecinos. Antes de bajarla, conviene revisar la potencia máxima demandada en el último año (la registra el contador inteligente) y qué equipos funcionan a la vez. Los costes regulados de subir o bajar la potencia y el límite de un cambio cada 12 meses son los mismos que explicamos en la guía <a href="@@guia-potencia@@">qué potencia de luz contratar</a>.</p>
+<h2>El bono social no se aplica</h2>
+<p>El bono social eléctrico es solo para personas físicas en su vivienda habitual, así que no se puede aplicar al contrato de las zonas comunes.</p>
+<h2>La inspección periódica de las instalaciones comunes</h2>
+<p>El Reglamento Electrotécnico para Baja Tensión (instrucción ITC-BT-05) obliga a pasar inspecciones periódicas a determinadas instalaciones. Las hace un Organismo de Control Autorizado (OCA), que contrata y paga la comunidad. Las más habituales en un edificio de viviendas son:</p>
+<ul>
+<li><strong>Instalaciones comunes de edificios de viviendas de más de 100 kW de potencia total instalada:</strong> cada 10 años.</li>
+<li><strong>Garajes de más de 25 plazas:</strong> cada 5 años.</li>
+<li><strong>Piscinas de más de 10 kW:</strong> cada 5 años.</li>
+</ul>
+<p>Si el resultado es condicionado o negativo, la comunidad tiene que corregir los defectos en el plazo que indique el acta. Cada comunidad autónoma controla el cumplimiento y puede tener sus propios procedimientos, así que conviene confirmarlo con un OCA o con el instalador de confianza de la finca.</p>
+<h2>Si el edificio tiene calefacción central de gas</h2>
+<p>La calefacción central suele tener un contrato de gas propio, a nombre de la comunidad, con un peaje que asigna la distribuidora según el consumo del año anterior. Las comunidades con calefacción central pueden, en determinadas condiciones, acogerse a la tarifa regulada de gas (TUR); como los requisitos han cambiado varias veces en los últimos años, conviene comprobarlos antes de renovar el contrato. La instalación también tiene sus propias inspecciones, como explicamos en la guía de <a href="@@guia-gas@@">cambio de titular del gas</a>.</p>
+<h2>Y los pisos de la comunidad</h2>
+<p>Cada vez que un propietario vende o alquila su piso, hay que hacer el cambio de titular de la luz y el gas de esa vivienda. Son trámites que suelen acabar en el despacho como consulta. Tienes los detalles en la guía sobre <a href="@@guia-alquiler@@">luz y gas en un piso de alquiler</a> y en la <a href="@@guia-datos@@">checklist de datos</a>.</p>
+{cta("¿Administras fincas? Cuando un propietario de tus comunidades vende o alquila, pásanos el contacto y nos ocupamos de la luz y el gas. Tu despacho cobra una comisión por cada alta.")}'''),
 ]
 
 for g in GUIAS:

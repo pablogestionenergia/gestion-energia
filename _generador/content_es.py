@@ -97,7 +97,7 @@ page(lang=L, group="agencias", path="inmobiliarias/", faq=FAQ_AG,
 </ul></div>
 <div class="box"><h3>Operaciones en las que encajamos</h3>
 <p>Compraventas y alquileres de larga duración, que es donde cambia el titular del suministro. Trabajamos muy bien con agencias que alquilan a <a href="@@guia-expats@@" style="text-decoration:underline">inquilinos extranjeros</a>: se quedan años y necesitan que alguien les resuelva el trámite.</p>
-<p>Si gestionas sobre todo alquiler por habitaciones o alquiler turístico, el titular no suele cambiar y no te aportaríamos tanto.</p></div>
+<p>Si gestionas sobre todo alquiler por habitaciones o alquiler turístico, el titular no suele cambiar y no te aportaríamos tanto.</p><p>¿Tu agencia está en Barcelona o alrededores? Mira <a href="@@barcelona@@" style="text-decoration:underline">cómo trabajamos con inmobiliarias de Barcelona</a>.</p></div>
 </div></div></section>
 <section class="section beneficios"><div class="wrap">
 <div class="center"><div class="eyebrow">Ventajas</div><h2 class="section-title">Por qué las agencias trabajan con nosotros</h2></div>
@@ -301,3 +301,57 @@ page(lang=L, group="privacidad", path="privacidad/", noindex=True,
 <h2>Cookies</h2>
 <p>Esta web no utiliza cookies propias ni de analítica o publicidad.</p>{GC_PRIV}
 </div></div></section>''')
+
+# ================= INMOBILIARIAS EN BARCELONA (landing local) =================
+FAQ_BCN = [
+ ("¿Hay un mínimo de operaciones al mes?", "No. Sin mínimos, sin permanencia y sin exclusividad: podéis empezar con un solo piso y ver cómo funciona."),
+ ("¿Tiene algún coste para la agencia?", "No. Para la agencia no tiene coste y además cobra una comisión por cada alta o cambio de titular. El importe depende del modelo de colaboración y te lo envío por privado."),
+ ("¿Trabajáis también fuera de la ciudad de Barcelona?", "Sí. Trabajamos 100 % en línea, así que atendemos igual a agencias del área metropolitana, del resto de Cataluña y de toda España."),
+ ("¿Podéis atender a inquilinos extranjeros?", "Sí. Tramitamos el suministro también en inglés, algo muy habitual en los alquileres a profesionales extranjeros en Barcelona."),
+ ("¿Qué pasa si el piso no tiene luz o le falta algún documento?", "Antes de tramitar te decimos qué hace falta (boletín eléctrico, cédula de habitabilidad, certificado de gas) para que no haya sorpresas el día de la entrega de llaves."),
+]
+page(lang=L, group="barcelona", path="inmobiliarias-barcelona/", nav="agencias", faq=FAQ_BCN,
+ title="Luz y gas para inmobiliarias en Barcelona | Gestión Energía",
+ desc="Altas y cambios de titular de luz y gas para inmobiliarias de Barcelona y su área metropolitana. Sin mínimos ni exclusividad, y tu agencia cobra comisión por cada operación.",
+ body=page_hero(L, "Luz y gas para inmobiliarias <span>en Barcelona</span>",
+   "Cada vez que entra un inquilino o se vende un piso, nos ocupamos del alta o el cambio de titular de la luz y el gas. Tu agencia no hace llamadas y cobra una comisión por cada alta o cambio de titular.",
+   crumbs=[("Inmobiliarias", "@@agencias@@"), ("Barcelona", None)],
+   ctas=f'<div class="hero-ctas"><a class="btn btn-oro" href="@@contacto@@">Quiero probar con un piso</a><a class="btn btn-linea" href="{wa("Hola Pablo, tengo una inmobiliaria en Barcelona y me interesa colaborar con Gestión Energía.")}" target="_blank" rel="noopener">WhatsApp{NT}</a></div>')
+ + f'''<section class="section"><div class="wrap">
+<div class="eyebrow">Desde Barcelona, para tu agencia</div>
+<h2 class="section-title">El trámite que nadie quiere hacer, resuelto en cada operación</h2>
+<div class="split">
+<div><ul class="checks">
+<li><strong>Cambio de titular</strong> de luz y gas a nombre del inquilino o del comprador, sin cortar el suministro.</li>
+<li><strong>Alta de suministro</strong> en pisos que llevan tiempo vacíos o con el contrato dado de baja.</li>
+<li><strong>Cambio de comercializadora</strong> si al cliente le conviene otra tarifa.</li>
+<li><strong>Incidencias</strong>: si el cliente se queda sin luz o sin gas, hablamos nosotros con la compañía.</li>
+<li><strong>Aviso a la agencia</strong> cuando todo está hecho.</li>
+</ul></div>
+<div class="box"><h3>Dónde trabajamos</h3>
+<p>Barcelona ciudad y su área metropolitana (L'Hospitalet, Badalona, Cornellà, Esplugues, Sant Cugat, Castelldefels…). Como todo el trámite es en línea, también atendemos agencias del resto de Cataluña y de toda España.</p>
+<p>Encajamos en compraventas y alquileres de larga duración, que es donde cambia el titular del suministro. Si alquilas a <a href="@@guia-expats@@" style="text-decoration:underline">inquilinos extranjeros</a>, mejor todavía: lo tramitamos también en inglés.</p></div>
+</div></div></section>
+<section class="section beneficios"><div class="wrap">
+<div class="center"><div class="eyebrow">Condiciones</div><h2 class="section-title">Probar no te compromete a nada</h2></div>
+<div class="cards-3">
+<div class="card">{I_EURO}<h3>Comisión por operación</h3><p>Tu agencia cobra por cada alta o cambio de titular. Para la agencia no tiene coste.</p></div>
+<div class="card">{I_CLOCK}<h3>Sin mínimos ni permanencia</h3><p>No hay un número mínimo de operaciones ni compromiso a futuro. Empieza con un piso.</p></div>
+<div class="card">{I_SHIELD}<h3>Sin exclusividad</h3><p>Puedes seguir trabajando con quien ya trabajes. Nos quedamos si te funcionamos.</p></div>
+</div></div></section>
+<section class="section"><div class="wrap">
+<div class="eyebrow">En Cataluña</div>
+<h2 class="section-title">Lo que conviene revisar al captar un piso en Barcelona</h2>
+<div class="split">
+<div><ul class="checks">
+<li><strong>Cédula de habitabilidad:</strong> Cataluña es una de las comunidades que la mantienen, y puede pedirse para vender, alquilar o dar de alta los suministros. Comprueba que está vigente cuando captes el piso.</li>
+<li><strong>Estado del suministro:</strong> si la luz o el gas están de baja, hará falta un alta y quizá un boletín eléctrico. Lo explicamos en la guía de <a href="@@guia-alta@@" style="text-decoration:underline">alta de luz en un piso sin suministro</a>.</li>
+<li><strong>Inspección del gas:</strong> pregunta al propietario cuándo fue la última y si quedó algo pendiente (ver la guía de <a href="@@guia-gas@@" style="text-decoration:underline">cambio de titular del gas</a>).</li>
+<li><strong>Facturas recientes:</strong> con una de luz y otra de gas tienes los dos <a href="@@guia-cups@@" style="text-decoration:underline">CUPS</a> desde el primer día.</li>
+</ul></div>
+<div class="box"><h3>Lo único que necesitamos de ti</h3><p>El nombre y el teléfono del cliente y la dirección de la vivienda. El resto de datos se los pedimos nosotros.</p><p>Si quieres tenerlo todo preparado, aquí tienes la <a href="@@guia-datos@@" style="text-decoration:underline">checklist de datos para tramitar luz y gas</a>.</p></div>
+</div></div></section>
+<section class="section beneficios"><div class="wrap"><div class="eyebrow">Cómo trabajamos</div><h2 class="section-title">Tres pasos, un solo contacto</h2>{pasos()}</div></section>
+{clients_block(L)}
+{faq_block(L, FAQ_BCN, "Preguntas de inmobiliarias de Barcelona", "Dudas habituales")}
+{cta_block(L, "Hola Pablo, tengo una inmobiliaria en Barcelona y me interesa colaborar con Gestión Energía.")}''')
