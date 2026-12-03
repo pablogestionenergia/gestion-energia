@@ -61,7 +61,7 @@ page(lang=L, group="home", path="",
 <section class="section modelos on-dark"><div class="wrap center">
 <div class="eyebrow">Modelos de colaboración</div>
 <h2 class="section-title">Elige cuánto quieres implicarte</h2>
-<p class="section-lead">Modelo Híbrido: tú captas y nosotros tramitamos. Modelo Partner: tu equipo tramita con nuestra plataforma y nuestro respaldo.</p>
+<p class="section-lead">Llave en mano: nos pasas el contacto y nosotros hacemos todo el trámite. Partner: tu equipo tramita con nuestra plataforma y nuestro respaldo.</p>
 <p style="margin-top:30px"><a class="btn btn-oro" href="@@modelos@@">Comparar los dos modelos</a></p>
 </div></section>
 {clients_block(L)}
@@ -142,18 +142,18 @@ page(lang=L, group="admin", path="administradores-de-fincas/", faq=FAQ_AD,
 
 # ================= MODELOS =================
 page(lang=L, group="modelos", path="modelos-de-colaboracion/",
- title="Modelos de colaboración Híbrido y Partner | Gestión Energía",
- desc="Dos formas de colaborar con Gestión Energía: Modelo Híbrido (tú captas, nosotros tramitamos) y Modelo Partner (tu equipo tramita con nuestra plataforma).",
+ title="Modelos de colaboración Llave en mano y Partner | Gestión Energía",
+ desc="Dos formas de colaborar con Gestión Energía: Llave en mano (nos pasas el contacto y hacemos todo el trámite) y Modelo Partner (tu equipo tramita con nuestra plataforma).",
  body=page_hero(L, "Elige cuánto quieres <span>implicarte</span>",
    "Dos formas de trabajar con nosotros, según el equipo que tenga tu agencia o tu despacho.", crumbs=[("Modelos de colaboración", None)])
  + f'''<section class="section modelos on-dark"><div class="wrap">
 <div class="modelos-grid" style="margin-top:0">
-<div class="modelo"><div class="modelo-tag">Equilibrio operativo</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Modelo Híbrido</h2>
-<p class="modelo-intro">Tú te centras en la captación comercial; nosotros nos ocupamos de la tramitación.</p>
-<div class="roles"><div class="rol"><strong>Tu parte</strong><span>Captar al cliente, la administración básica y la firma.</span></div>
-<div class="rol"><strong>Nuestra parte</strong><span>Toda la operación técnica: altas y tramitación con la comercializadora.</span></div></div>
+<div class="modelo"><div class="modelo-tag">Cero complicaciones</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Llave en mano</h2>
+<p class="modelo-intro">Tú nos pasas el contacto; nosotros hacemos todo el trámite.</p>
+<div class="roles"><div class="rol"><strong>Tu parte</strong><span>Pasarnos el contacto del inquilino o del comprador.</span></div>
+<div class="rol"><strong>Nuestra parte</strong><span>Todo el trámite con la comercializadora, de principio a fin.</span></div></div>
 <div class="ideal"><strong>Ideal para</strong> inmobiliarias centradas en cerrar operaciones rápido que quieren agilizar procesos.</div>
-<a href="{wa("Hola Pablo, me gustaría recibir las condiciones del Modelo Híbrido.")}" class="btn btn-verde" target="_blank" rel="noopener">Pedir condiciones{NT}</a></div>
+<a href="{wa("Hola Pablo, me gustaría recibir las condiciones de Llave en mano.")}" class="btn btn-verde" target="_blank" rel="noopener">Pedir condiciones{NT}</a></div>
 <div class="modelo"><div class="modelo-tag">Máxima rentabilidad</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Modelo Partner</h2>
 <p class="modelo-intro">Tu agencia lleva toda la operativa con nuestra plataforma y nuestro respaldo.</p>
 <div class="roles"><div class="rol"><strong>Tu parte</strong><span>Tramitar las altas desde nuestra plataforma, la administración y la firma de contratos.</span></div>
@@ -166,7 +166,7 @@ page(lang=L, group="modelos", path="modelos-de-colaboracion/",
 <section class="section"><div class="wrap">
 <div class="center"><div class="eyebrow">Comparativa</div><h2 class="section-title">Los dos modelos, lado a lado</h2></div>
 <div class="tabla-wrap"><table class="tabla">
-<thead><tr><th scope="col"></th><th scope="col">Híbrido</th><th scope="col">Partner</th></tr></thead>
+<thead><tr><th scope="col"></th><th scope="col">Llave en mano</th><th scope="col">Partner</th></tr></thead>
 <tbody>
 <tr><th scope="row">Quién capta al cliente</th><td>Tu agencia</td><td>Tu agencia</td></tr>
 <tr><th scope="row">Quién tramita el alta</th><td>Gestión Energía</td><td>Tu equipo, desde nuestra plataforma</td></tr>

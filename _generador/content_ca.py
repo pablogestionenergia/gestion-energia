@@ -42,7 +42,7 @@ page(lang=L, group="home", path="ca/",
 </div></div></section>
 <section class="section modelos on-dark"><div class="wrap center">
 <div class="eyebrow">Models de col·laboració</div><h2 class="section-title">Tria quant vols implicar-te</h2>
-<p class="section-lead">Model Híbrid: tu captes i nosaltres tramitem. Model Partner: el teu equip tramita amb la nostra plataforma i el nostre suport.</p>
+<p class="section-lead">Clau en mà: ens passes el contacte i nosaltres fem tot el tràmit. Partner: el teu equip tramita amb la nostra plataforma i el nostre suport.</p>
 <p style="margin-top:30px"><a class="btn btn-oro" href="@@modelos@@">Comparar els dos models</a></p></div></section>
 {clients_block(L)}
 {cta_block(L)}''')
@@ -101,16 +101,16 @@ page(lang=L, group="admin", path="ca/administradors-de-finques/", faq=FAQ_AD,
 {cta_block(L)}''')
 
 page(lang=L, group="modelos", path="ca/models-de-collaboracio/",
- title="Models de col·laboració Híbrid i Partner | Gestión Energía",
- desc="Dues maneres de col·laborar amb Gestión Energía: Model Híbrid (tu captes, nosaltres tramitem) i Model Partner (el teu equip tramita amb la nostra plataforma).",
+ title="Models de col·laboració Clau en mà i Partner | Gestión Energía",
+ desc="Dues maneres de col·laborar amb Gestión Energía: Clau en mà (ens passes el contacte i fem tot el tràmit) i Model Partner (el teu equip tramita amb la nostra plataforma).",
  body=page_hero(L, "Tria quant vols <span>implicar-te</span>", "Dues maneres de treballar amb nosaltres, segons l'equip que tingui la teva agència o el teu despatx.", crumbs=[("Models de col·laboració", None)])
  + f'''<section class="section modelos on-dark"><div class="wrap"><div class="modelos-grid" style="margin-top:0">
-<div class="modelo"><div class="modelo-tag">Equilibri operatiu</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Model Híbrid</h2>
-<p class="modelo-intro">Tu et centres en la captació comercial; nosaltres ens ocupem de la tramitació.</p>
-<div class="roles"><div class="rol"><strong>La teva part</strong><span>Captar el client, l'administració bàsica i la signatura.</span></div>
-<div class="rol"><strong>La nostra part</strong><span>Tota l'operació tècnica: altes i tramitació amb la comercialitzadora.</span></div></div>
+<div class="modelo"><div class="modelo-tag">Zero complicacions</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Clau en mà</h2>
+<p class="modelo-intro">Tu ens passes el contacte; nosaltres fem tot el tràmit.</p>
+<div class="roles"><div class="rol"><strong>La teva part</strong><span>Passar-nos el contacte del llogater o del comprador.</span></div>
+<div class="rol"><strong>La nostra part</strong><span>Tot el tràmit amb la comercialitzadora, de principi a fi.</span></div></div>
 <div class="ideal"><strong>Ideal per a</strong> immobiliàries centrades a tancar operacions ràpid que volen agilitzar processos.</div>
-<a href="{wa("Hola Pablo, m'agradaria rebre les condicions del Model Híbrid.")}" class="btn btn-verde" target="_blank" rel="noopener">Demanar condicions{NT}</a></div>
+<a href="{wa("Hola Pablo, m'agradaria rebre les condicions de Clau en mà.")}" class="btn btn-verde" target="_blank" rel="noopener">Demanar condicions{NT}</a></div>
 <div class="modelo"><div class="modelo-tag">Màxima rendibilitat</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Model Partner</h2>
 <p class="modelo-intro">La teva agència porta tota l'operativa amb la nostra plataforma i el nostre suport.</p>
 <div class="roles"><div class="rol"><strong>La teva part</strong><span>Tramitar les altes des de la nostra plataforma, l'administració i la signatura de contractes.</span></div>

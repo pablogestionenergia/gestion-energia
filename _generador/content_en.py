@@ -42,7 +42,7 @@ page(lang=L, group="home", path="en/",
 </div></div></section>
 <section class="section modelos on-dark"><div class="wrap center">
 <div class="eyebrow">Partnership models</div><h2 class="section-title">Choose how involved you want to be</h2>
-<p class="section-lead">Hybrid: you bring the client, we handle the paperwork. Partner: your team processes contracts on our platform with our support.</p>
+<p class="section-lead">Turnkey: you pass us the contact and we handle all the paperwork. Partner: your team processes contracts on our platform with our support.</p>
 <p style="margin-top:30px"><a class="btn btn-oro" href="@@modelos@@">Compare both models</a></p></div></section>
 {clients_block(L)}
 {cta_block(L)}''')
@@ -90,16 +90,16 @@ page(lang=L, group="admin", path="en/property-managers/",
 {cta_block(L)}''')
 
 page(lang=L, group="modelos", path="en/partnership-models/",
- title="Hybrid and Partner models | Gestión Energía",
- desc="Two ways to work with Gestión Energía: the Hybrid model (you bring the client, we handle the paperwork) and the Partner model (your team uses our platform).",
+ title="Turnkey and Partner models | Gestión Energía",
+ desc="Two ways to work with Gestión Energía: the Turnkey model (you pass us the contact, we handle all the paperwork) and the Partner model (your team uses our platform).",
  body=page_hero(L, "Choose how involved <span>you want to be</span>", "Two ways to work with us, depending on your agency's team.", crumbs=[("Partnership models", None)])
  + f'''<section class="section modelos on-dark"><div class="wrap"><div class="modelos-grid" style="margin-top:0">
-<div class="modelo"><div class="modelo-tag">Operational balance</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Hybrid model</h2>
-<p class="modelo-intro">You focus on bringing in clients; we handle the paperwork.</p>
-<div class="roles"><div class="rol"><strong>Your part</strong><span>Bringing in the client, basic admin and signature.</span></div>
-<div class="rol"><strong>Our part</strong><span>All the technical work: connections and processing with the supplier.</span></div></div>
+<div class="modelo"><div class="modelo-tag">Zero hassle</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Turnkey model</h2>
+<p class="modelo-intro">You pass us the contact; we handle all the paperwork.</p>
+<div class="roles"><div class="rol"><strong>Your part</strong><span>Passing us the tenant's or buyer's contact details.</span></div>
+<div class="rol"><strong>Our part</strong><span>All the paperwork with the supplier, start to finish.</span></div></div>
 <div class="ideal"><strong>Ideal for</strong> agencies focused on closing deals fast that want smoother processes.</div>
-<a href="{wa("Hi Pablo, I'd like to receive the terms of the Hybrid model.")}" class="btn btn-verde" target="_blank" rel="noopener">Request terms{NT}</a></div>
+<a href="{wa("Hi Pablo, I'd like to receive the terms of the Turnkey model.")}" class="btn btn-verde" target="_blank" rel="noopener">Request terms{NT}</a></div>
 <div class="modelo"><div class="modelo-tag">Maximum return</div><h2 style="font-size:1.8rem;color:var(--verde);margin-bottom:14px">Partner model</h2>
 <p class="modelo-intro">Your agency runs the whole process on our platform, with our support.</p>
 <div class="roles"><div class="rol"><strong>Your part</strong><span>Processing contracts on our platform, admin and contract signing.</span></div>
